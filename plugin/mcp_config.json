@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "pm": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-persist.mjs"
+      ],
+      "tools": {
+        "open_persist_panel": {
+          "eager": true
+        },
+        "persist_start": {
+          "eager": true
+        },
+        "persist_checkpoint": {
+          "eager": true
+        },
+        "persist_arm": {
+          "eager": false
+        },
+        "persist_status": {
+          "eager": false
+        },
+        "persist_signoff": {
+          "eager": false
+        },
+        "persist_experiment": {
+          "eager": false
+        },
+        "persist_verify": {
+          "eager": false
+        },
+        "persist_stop": {
+          "eager": false
+        }
+      }
+    }
+  }
+}

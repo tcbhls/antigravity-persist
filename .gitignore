@@ -1,0 +1,14 @@
+# 运行时会话状态、交接快照、LS 端点缓存与审计日志（严禁入库）
+state/
+*.handoff.md
+*.experiments.jsonl
+.ls-relay.json
+.agpersist-deployed.json
+
+# 依赖与系统临时文件
+node_modules/
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

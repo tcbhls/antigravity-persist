@@ -1,0 +1,37 @@
+{
+  "name": "antigravity-persist",
+  "version": "4.0.0",
+  "description": "Antigravity ∞ 持久模式（Persistent Mode）：按目标持续闭环、多波次定时冲刺、机械门禁验收、指标爬山与跨对话无损接力插件。",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "tcbhls",
+    "url": "https://github.com/tcbhls"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tcbhls/antigravity-persist.git"
+  },
+  "homepage": "https://github.com/tcbhls/antigravity-persist#readme",
+  "bin": {
+    "agpersist": "./bin/agpersist.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "mcp",
+    "mcp-app",
+    "autonomous-agent",
+    "persistent-mode",
+    "autoresearch"
+  ],
+  "scripts": {
+    "test": "node --test tests/persist.test.mjs",
+    "sync": "node bin/agpersist.mjs sync",
+    "selfcheck": "node bin/agpersist.mjs selfcheck",
+    "status": "node bin/agpersist.mjs status"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

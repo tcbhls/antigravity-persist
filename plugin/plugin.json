@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-persist",
+  "displayName": "Antigravity ∞ 持久模式 (Persistent)",
+  "description": "按目标持续工作，记录可恢复的进度和验收结果。可选深度打磨、命令验收、指标优化和定时接力。",
+  "version": "4.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "tcbhls",
+    "url": "https://github.com/tcbhls"
+  },
+  "homepage": "https://github.com/tcbhls/antigravity-persist",
+  "repository": "https://github.com/tcbhls/antigravity-persist",
+  "suggestedPrompts": [
+    "打开持久模式面板",
+    "@persist 完成待办清单并记录交付依据 --preset adaptive",
+    "@persist 持续优化 2 小时 --preset max_quality"
+  ]
+}
